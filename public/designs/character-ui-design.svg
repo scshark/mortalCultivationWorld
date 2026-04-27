@@ -1,0 +1,107 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#0F1713"/>
+  <text x="56" y="72" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700">凡人修仙世界 - 游戏角色 UI 设计图</text>
+  <text x="58" y="108" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16">本地 SVG 设计稿：角色创建、战斗 HUD、角色面板、储物装备视觉规范。</text>
+
+  <g transform="translate(56 150)">
+    <rect width="350" height="620" rx="18" fill="#18241D" stroke="#40513E"/>
+    <text x="28" y="46" fill="#D5C36B" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">凡人入世</text>
+    <text x="28" y="84" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700">创建角色</text>
+    <rect x="28" y="122" width="294" height="56" rx="8" fill="#26362A" stroke="#40513E"/>
+    <text x="44" y="145" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="12">道号</text>
+    <text x="44" y="166" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700">陆青山</text>
+    <rect x="28" y="214" width="294" height="176" rx="12" fill="#2D331F" stroke="#D5C36B" stroke-opacity="0.45"/>
+    <circle cx="82" cy="278" r="44" fill="#354626" stroke="#D5C36B"/>
+    <text x="49" y="288" fill="#F4E7A6" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700">木火土</text>
+    <text x="146" y="262" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700">资质均衡</text>
+    <text x="146" y="298" fill="#D8E5D2" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14">灵根：木 / 火 / 土</text>
+    <text x="146" y="326" fill="#D8E5D2" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14">性格：谨慎</text>
+    <rect x="28" y="432" width="138" height="48" rx="8" fill="#263A2C" stroke="#40513E"/>
+    <text x="68" y="462" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700">重随机缘</text>
+    <rect x="184" y="432" width="138" height="48" rx="8" fill="#5C4E24" stroke="#D5C36B"/>
+    <text x="218" y="462" fill="#F4E7A6" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700">踏入修仙界</text>
+    <text x="28" y="536" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">角色创建阶段强调灵根、性格和道号。</text>
+  </g>
+
+  <g transform="translate(444 150)">
+    <rect width="456" height="620" rx="18" fill="#18241D" stroke="#40513E"/>
+    <circle cx="142" cy="158" r="86" fill="#79B77D" fill-opacity="0.12"/>
+    <circle cx="142" cy="158" r="62" stroke="#D5C36B" stroke-opacity="0.35"/>
+    <ellipse cx="142" cy="262" rx="62" ry="14" fill="#080D0A" fill-opacity="0.45"/>
+    <path d="M103 166C105 126 124 108 142 108C162 108 181 127 181 166L188 250H96L103 166Z" fill="#6FB6C2" stroke="#EAF2E5" stroke-width="4"/>
+    <circle cx="142" cy="88" r="29" fill="#E6C8A7" stroke="#080D0A" stroke-width="3"/>
+    <path d="M108 88C120 50 167 50 181 88C160 74 130 74 108 88Z" fill="#1C1712"/>
+    <rect x="190" y="126" width="9" height="112" rx="4.5" fill="#D5C36B" stroke="#080D0A" stroke-width="2"/>
+    <text x="270" y="82" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700">陆青山</text>
+    <rect x="270" y="104" width="92" height="28" rx="14" fill="#223226" stroke="#D5C36B"/>
+    <text x="284" y="123" fill="#D5C36B" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">炼气一层</text>
+    <text x="270" y="174" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">气血</text>
+    <rect x="270" y="190" width="132" height="9" rx="4.5" fill="#314137"/>
+    <rect x="270" y="190" width="112" height="9" rx="4.5" fill="#B64949"/>
+    <text x="270" y="232" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">灵气</text>
+    <rect x="270" y="248" width="132" height="9" rx="4.5" fill="#314137"/>
+    <rect x="270" y="248" width="64" height="9" rx="4.5" fill="#6FB6C2"/>
+
+    <g transform="translate(34 330)">
+      <rect width="112" height="58" rx="8" fill="#26362A"/>
+      <text x="12" y="22" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="12">灵根</text>
+      <text x="12" y="44" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700">木/火/土</text>
+    </g>
+    <g transform="translate(164 330)">
+      <rect width="112" height="58" rx="8" fill="#26362A"/>
+      <text x="12" y="22" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="12">性格</text>
+      <text x="12" y="44" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700">谨慎</text>
+    </g>
+    <g transform="translate(294 330)">
+      <rect width="112" height="58" rx="8" fill="#26362A"/>
+      <text x="12" y="22" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="12">兵器</text>
+      <text x="12" y="44" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700">精铁剑</text>
+    </g>
+    <text x="34" y="458" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700">装备槽</text>
+    <g fill="#26362A" stroke="#40513E">
+      <rect x="34" y="486" width="84" height="56" rx="8"/>
+      <rect x="132" y="486" width="84" height="56" rx="8"/>
+      <rect x="230" y="486" width="84" height="56" rx="8"/>
+      <rect x="328" y="486" width="84" height="56" rx="8"/>
+    </g>
+    <text x="57" y="520" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">法袍</text>
+    <text x="155" y="520" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">法器</text>
+    <text x="253" y="520" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">护符</text>
+    <text x="351" y="520" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">储物</text>
+  </g>
+
+  <g transform="translate(938 150)">
+    <rect width="446" height="620" rx="18" fill="#18241D" stroke="#40513E"/>
+    <text x="28" y="46" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700">战斗 HUD</text>
+    <rect x="28" y="82" width="390" height="190" rx="14" fill="#1B2D21" stroke="#40513E"/>
+    <circle cx="126" cy="180" r="38" fill="#79B77D" fill-opacity="0.25"/>
+    <rect x="112" y="160" width="28" height="48" rx="8" fill="#6FB6C2" stroke="#EAF2E5"/>
+    <circle cx="126" cy="146" r="14" fill="#E6C8A7" stroke="#080D0A"/>
+    <ellipse cx="292" cy="170" rx="34" ry="44" fill="#B15C4A" stroke="#080D0A"/>
+    <rect x="184" y="168" width="72" height="18" rx="9" fill="#D9784B"/>
+    <circle cx="252" cy="177" r="22" fill="#D5C36B" fill-opacity="0.28"/>
+    <text x="260" y="236" fill="#F0D7BE" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">青鬃妖狼</text>
+    <rect x="28" y="310" width="390" height="70" rx="10" fill="#26362A" stroke="#D9784B"/>
+    <text x="46" y="338" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">目标：青鬃妖狼</text>
+    <text x="46" y="362" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">炼气一层 / 气血 34</text>
+    <g transform="translate(28 424)">
+      <rect width="112" height="76" rx="8" fill="#26392D" stroke="#D5C36B"/>
+      <text x="12" y="24" fill="#D5C36B" font-family="Arial" font-size="16" font-weight="700">J</text>
+      <text x="12" y="48" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">御剑斩</text>
+      <text x="12" y="67" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11">灵气 0</text>
+    </g>
+    <g transform="translate(158 424)">
+      <rect width="112" height="76" rx="8" fill="#26392D" stroke="#D9784B"/>
+      <text x="12" y="24" fill="#D9784B" font-family="Arial" font-size="16" font-weight="700">K</text>
+      <text x="12" y="48" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">火弹术</text>
+      <text x="12" y="67" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11">灵气 18</text>
+    </g>
+    <g transform="translate(288 424)">
+      <rect width="112" height="76" rx="8" fill="#26392D" stroke="#78A85F"/>
+      <text x="12" y="24" fill="#78A85F" font-family="Arial" font-size="16" font-weight="700">L</text>
+      <text x="12" y="48" fill="#EAF2E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">缠木诀</text>
+      <text x="12" y="67" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11">灵气 12</text>
+    </g>
+    <text x="28" y="560" fill="#AEBDAA" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13">HUD 需要跟随战斗节奏刷新目标、技能冷却与灵气消耗。</text>
+  </g>
+</svg>
